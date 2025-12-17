@@ -118,12 +118,12 @@ function LabTechnicianDashboard({ onLogout }) {
                 <h3>Recently Completed</h3>
                 <div className="completed-item">
                   <p><strong>Urine Analysis</strong></p>
-                  <p>Patient: Emma Wilson</p>
+                  <p>Patient: Hemanta Thapa</p>
                   <p>Completed: 16 Dec 2025, 10:30 AM</p>
                 </div>
                 <div className="completed-item">
                   <p><strong>Thyroid Profile</strong></p>
-                  <p>Patient: Michael Davis</p>
+                  <p>Patient: Anju Kunwar</p>
                   <p>Completed: 16 Dec 2025, 10:00 AM</p>
                 </div>
                 <button className="btn-secondary" onClick={() => setActivePage('completed')}>
@@ -144,9 +144,9 @@ function LabTechnicianDashboard({ onLogout }) {
                   <h3>Complete Blood Count (CBC)</h3>
                   <span className="status-badge pending">Sample Collected</span>
                 </div>
-                <p><strong>Patient:</strong> John Doe</p>
+                <p><strong>Patient:</strong> Bikash Karki</p>
                 <p><strong>Patient ID:</strong> PAT-001</p>
-                <p><strong>Ordered by:</strong> Dr. Sarah Smith</p>
+                <p><strong>Ordered by:</strong> Dr. Sara Rai</p>
                 <p><strong>Order Date:</strong> 16 Dec 2025, 8:00 AM</p>
                 <p><strong>Sample ID:</strong> SMPL-12345</p>
                 <p><strong>Sample Type:</strong> Blood</p>
@@ -161,9 +161,9 @@ function LabTechnicianDashboard({ onLogout }) {
                   <h3>Lipid Profile</h3>
                   <span className="status-badge pending">Sample Collected</span>
                 </div>
-                <p><strong>Patient:</strong> Mary Johnson</p>
+                <p><strong>Patient:</strong> Pabitra Bhattrai</p>
                 <p><strong>Patient ID:</strong> PAT-002</p>
-                <p><strong>Ordered by:</strong> Dr. Mike Johnson</p>
+                <p><strong>Ordered by:</strong> Dr. Manoj Rana</p>
                 <p><strong>Order Date:</strong> 16 Dec 2025, 7:30 AM</p>
                 <p><strong>Sample ID:</strong> SMPL-12346</p>
                 <p><strong>Sample Type:</strong> Blood</p>
@@ -178,9 +178,9 @@ function LabTechnicianDashboard({ onLogout }) {
                   <h3>Blood Sugar - Fasting</h3>
                   <span className="status-badge urgent">Urgent</span>
                 </div>
-                <p><strong>Patient:</strong> Robert Brown</p>
+                <p><strong>Patient:</strong> Ritu Bogati</p>
                 <p><strong>Patient ID:</strong> PAT-003</p>
-                <p><strong>Ordered by:</strong> Dr. Sarah Smith</p>
+                <p><strong>Ordered by:</strong> Dr. Sara Rai</p>
                 <p><strong>Order Date:</strong> 16 Dec 2025, 7:00 AM</p>
                 <p><strong>Sample ID:</strong> SMPL-12347</p>
                 <p><strong>Sample Type:</strong> Blood</p>
@@ -195,9 +195,9 @@ function LabTechnicianDashboard({ onLogout }) {
                   <h3>Urine Analysis</h3>
                   <span className="status-badge pending">Sample Collected</span>
                 </div>
-                <p><strong>Patient:</strong> Emma Wilson</p>
+                <p><strong>Patient:</strong> Sajan Vaidya</p>
                 <p><strong>Patient ID:</strong> PAT-004</p>
-                <p><strong>Ordered by:</strong> Dr. Emily Brown</p>
+                <p><strong>Ordered by:</strong> Dr. Alisha Panthi</p>
                 <p><strong>Order Date:</strong> 16 Dec 2025, 9:00 AM</p>
                 <p><strong>Sample ID:</strong> SMPL-12348</p>
                 <p><strong>Sample Type:</strong> Urine</p>
@@ -280,7 +280,7 @@ function LabTechnicianDashboard({ onLogout }) {
             <div className="in-progress-tests">
               <h2>Currently Processing</h2>
               <div className="test-card card">
-                <h3>Thyroid Profile - Michael Davis</h3>
+                <h3>Thyroid Profile - Miachel Chettri</h3>
                 <p>Status: Quality Check</p>
                 <p>Started: 16 Dec 2025, 9:30 AM</p>
                 <button className="btn-secondary">Continue</button>
@@ -299,9 +299,9 @@ function LabTechnicianDashboard({ onLogout }) {
                   <h3>Complete Blood Count (CBC)</h3>
                   <span className="status-badge completed">Report Uploaded</span>
                 </div>
-                <p><strong>Patient:</strong> Emma Wilson</p>
+                <p><strong>Patient:</strong> Suraj Tamang</p>
                 <p><strong>Sample ID:</strong> SMPL-12340</p>
-                <p><strong>Ordered by:</strong> Dr. Sarah Smith</p>
+                <p><strong>Ordered by:</strong> Dr. Sara Rai</p>
                 <p><strong>Completed:</strong> 16 Dec 2025, 10:30 AM</p>
                 <p><strong>Processed by:</strong> David Miller</p>
                 <button className="btn-secondary">View Report</button>
@@ -312,11 +312,11 @@ function LabTechnicianDashboard({ onLogout }) {
                   <h3>Thyroid Profile</h3>
                   <span className="status-badge completed">Report Uploaded</span>
                 </div>
-                <p><strong>Patient:</strong> Michael Davis</p>
+                <p><strong>Patient:</strong> Neha Jha</p>
                 <p><strong>Sample ID:</strong> SMPL-12341</p>
-                <p><strong>Ordered by:</strong> Dr. Mike Johnson</p>
+                <p><strong>Ordered by:</strong> Dr. Imran Ansari</p>
                 <p><strong>Completed:</strong> 16 Dec 2025, 10:00 AM</p>
-                <p><strong>Processed by:</strong> David Miller</p>
+                <p><strong>Processed by:</strong> Maya Gurung</p>
                 <button className="btn-secondary">View Report</button>
               </div>
 
@@ -325,9 +325,9 @@ function LabTechnicianDashboard({ onLogout }) {
                   <h3>Chest X-Ray</h3>
                   <span className="status-badge completed">Report Uploaded</span>
                 </div>
-                <p><strong>Patient:</strong> Robert Brown</p>
+                <p><strong>Patient:</strong> Arya Tamang</p>
                 <p><strong>Sample ID:</strong> SMPL-12342</p>
-                <p><strong>Ordered by:</strong> Dr. Sarah Smith</p>
+                <p><strong>Ordered by:</strong> Dr. Sara Rai</p>
                 <p><strong>Completed:</strong> 15 Dec 2025, 4:00 PM</p>
                 <p><strong>Processed by:</strong> David Miller</p>
                 <button className="btn-secondary">View Report</button>
