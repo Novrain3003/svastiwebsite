@@ -3,6 +3,7 @@ import AppointmentPage from '../pages/AppointmentPage'
 import EMRPage from '../pages/EMRPage'
 import LabPage from '../pages/LabPage'
 import PharmacyPage from '../pages/PharmacyPage'
+import CalendarView from './CalendarView'
 
 function DoctorDashboard({ onLogout }) {
   const [activePage, setActivePage] = useState('dashboard')
@@ -29,6 +30,12 @@ function DoctorDashboard({ onLogout }) {
           <li onClick={() => setActivePage('lab')} className={activePage === 'lab' ? 'active' : ''}>
             Lab Reports
           </li>
+          <li onClick={() => setActivePage('analytics')} className={activePage === 'analytics' ? 'active' : ''}>
+  Analytics
+</li>
+<li onClick={() => setActivePage('calendar')} className={activePage === 'calendar' ? 'active' : ''}>
+  Calendar
+</li>
         </ul>
         <button onClick={onLogout} className="logout-btn">Logout</button>
       </nav>
@@ -136,6 +143,8 @@ function DoctorDashboard({ onLogout }) {
         {activePage === 'patients' && <EMRPage role="doctor" />}
         {activePage === 'prescriptions' && <PharmacyPage role="doctor" />}
         {activePage === 'lab' && <LabPage role="doctor" />}
+        {activePage === 'analytics' && <AnalyticsPage role="doctor" />}
+        {activePage === 'calendar' && <CalendarView role="doctor" />}
       </main>
     </div>
   )

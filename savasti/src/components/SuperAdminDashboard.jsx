@@ -31,6 +31,9 @@ function SuperAdminDashboard({ onLogout }) {
           <li onClick={() => setActivePage('logs')} className={activePage === 'logs' ? 'active' : ''}>
             Global Audit Logs
           </li>
+          <li onClick={() => setActivePage('analytics')} className={activePage === 'analytics' ? 'active' : ''}>
+  Analytics
+</li>
         </ul>
         <button onClick={onLogout} className="logout-btn">Logout</button>
       </nav>

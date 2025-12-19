@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import CalendarView from './CalendarView'
 
 function NurseDashboard({ onLogout }) {
   const [activePage, setActivePage] = useState('dashboard')
@@ -22,6 +23,9 @@ function NurseDashboard({ onLogout }) {
           <li onClick={() => setActivePage('tasks')} className={activePage === 'tasks' ? 'active' : ''}>
             Today's Tasks
           </li>
+          <li onClick={() => setActivePage('calendar')} className={activePage === 'calendar' ? 'active' : ''}>
+  Calendar
+</li>
         </ul>
         <button onClick={onLogout} className="logout-btn">Logout</button>
       </nav>
@@ -340,6 +344,8 @@ function NurseDashboard({ onLogout }) {
             </div>
           </div>
         )}
+         {activePage === 'calendar' && <CalendarView role="nurse" />}
+        {activePage === 'notifications' && <NotificationsPage role="nurse" />}
       </main>
     </div>
   )

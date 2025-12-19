@@ -8,6 +8,7 @@ import PharmacistDashboard from './components/PharmacistDashboard'
 import CounselorDashboard from './components/CounselorDashboard'
 import AdminDashboard from './components/AdminDashboard'
 import SuperAdminDashboard from './components/SuperAdminDashboard'
+import AnalyticsPage from './components/AnalyticsPage'
 
 function App() {
   const [currentUser, setCurrentUser] = useState(null)
@@ -37,6 +38,7 @@ function App() {
       {currentRole === 'counselor' && <CounselorDashboard onLogout={handleLogout} />}
       {currentRole === 'admin' && <AdminDashboard onLogout={handleLogout} />}
       {currentRole === 'super_admin' && <SuperAdminDashboard onLogout={handleLogout} />}
+      {currentRole == 'analytics' && <AnalyticsPage onLogout={handleLogut} />}
     </div>
   )
 }

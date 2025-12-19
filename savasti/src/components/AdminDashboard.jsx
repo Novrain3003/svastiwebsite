@@ -28,6 +28,9 @@ function AdminDashboard({ onLogout }) {
           <li onClick={() => setActivePage('settings')} className={activePage === 'settings' ? 'active' : ''}>
             Settings
           </li>
+          <li onClick={() => setActivePage('analytics')} className={activePage === 'analytics' ? 'active' : ''}>
+  Analytics
+</li>
         </ul>
         <button onClick={onLogout} className="logout-btn">Logout</button>
       </nav>

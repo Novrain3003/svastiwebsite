@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import NotificationsPage from "./NotificationPages"
+import AnalyticsPage from './AnalyticsPage'
 
 function PharmacistDashboard({ onLogout }) {
   const [activePage, setActivePage] = useState('dashboard')
@@ -21,6 +23,12 @@ function PharmacistDashboard({ onLogout }) {
           </li>
           <li onClick={() => setActivePage('inventory')} className={activePage === 'inventory' ? 'active' : ''}>
             Inventory
+          </li>
+          <li onClick={() => setActivePage('notifications')} className={activePage === 'notifications' ? 'active' : ''}>
+            Notifications
+          </li>
+          <li onClick={() => setActivePage('analytics')} className={activePage === 'analytics' ? 'active' : ''}>
+            Analytics
           </li>
         </ul>
         <button onClick={onLogout} className="logout-btn">Logout</button>
@@ -417,6 +425,9 @@ function PharmacistDashboard({ onLogout }) {
             </div>
           </div>
         )}
+
+        {activePage === 'notifications' && <NotificationsPage role="pharmacist" />}
+        {activePage === 'analytics' && <AnalyticsPage role="pharmacist" />}
       </main>
     </div>
   )

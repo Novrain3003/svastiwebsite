@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import NotificationPages from './NotificationPages'
+import CalendarView from './CalendarView'
 
 function CounselorDashboard({ onLogout }) {
   const [activePage, setActivePage] = useState('dashboard')
@@ -26,6 +28,15 @@ function CounselorDashboard({ onLogout }) {
           <li onClick={() => setActivePage('notes')} className={activePage === 'notes' ? 'active' : ''}>
             Session Notes
           </li>
+          <li onClick={() => setActivePage('analytics')} className={activePage === 'analytics' ? 'active' : ''}>
+  Analytics
+</li>
+<li onClick={() => setActivePage('calendar')} className={activePage === 'calendar' ? 'active' : ''}>
+  Calendar
+</li>
+<li onClick={() => setActivePage('notifications')} className={activePage === 'notifications' ? 'active' : ''}>
+  Notifications
+</li>
         </ul>
         <button onClick={onLogout} className="logout-btn">Logout</button>
       </nav>
@@ -287,6 +298,8 @@ function CounselorDashboard({ onLogout }) {
             </div>
           </div>
         )}
+        {activePage === 'calendar' && <CalendarView role="counselor" />}
+{activePage === 'notifications' && <NotificationsPage role="counselor" />}
       </main>
     </div>
   )
